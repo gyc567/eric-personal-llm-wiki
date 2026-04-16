@@ -1,0 +1,539 @@
+{
+  "nodes": [
+    {
+      "id": "汪滔",
+      "label": "汪滔",
+      "file_type": "document",
+      "source_file": "wiki/entities/汪滔.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "大疆创新",
+      "label": "大疆创新",
+      "file_type": "document",
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "天空之城",
+      "label": "天空之城",
+      "file_type": "document",
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "宋玮",
+      "label": "宋玮",
+      "file_type": "document",
+      "source_file": "wiki/sources/汪滔访谈-晚点2025.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "李泽湘",
+      "label": "李泽湘",
+      "file_type": "document",
+      "source_file": "wiki/entities/汪滔.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "拓竹",
+      "label": "拓竹",
+      "file_type": "document",
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "熵减管理",
+      "label": "熵减管理",
+      "file_type": "document",
+      "source_file": "wiki/concepts/熵减管理.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "创业成长曲线",
+      "label": "创业成长曲线",
+      "file_type": "document",
+      "source_file": "wiki/concepts/创业成长曲线.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "管理第一宇宙速度",
+      "label": "管理第一宇宙速度",
+      "file_type": "document",
+      "source_file": "wiki/concepts/熵减管理.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "熵减带宽",
+      "label": "熵减带宽",
+      "file_type": "document",
+      "source_file": "wiki/concepts/熵减管理.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "激极尽志",
+      "label": "激极尽志",
+      "file_type": "document",
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "求真品诚",
+      "label": "求真品诚",
+      "file_type": "document",
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "金字塔型组织",
+      "label": "金字塔型组织",
+      "file_type": "document",
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "田园时代",
+      "label": "田园时代",
+      "file_type": "document",
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "天才驱动",
+      "label": "天才驱动",
+      "file_type": "document",
+      "source_file": "wiki/concepts/创业成长曲线.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "系统驱动",
+      "label": "系统驱动",
+      "file_type": "document",
+      "source_file": "wiki/concepts/创业成长曲线.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "Drive驱动",
+      "label": "Drive驱动",
+      "file_type": "document",
+      "source_file": "wiki/sources/汪滔访谈-晚点2025.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": "2026-04-16",
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "汪滔访谈-晚点2025",
+      "label": "汪滔访谈-晚点2025",
+      "file_type": "document",
+      "source_file": "wiki/sources/汪滔访谈-晚点2025.md",
+      "source_location": null,
+      "source_url": "https://www.latepost.com",
+      "captured_at": "2026-04-16",
+      "author": "宋玮",
+      "contributor": null
+    },
+    {
+      "id": "raw对话大疆汪滔",
+      "label": "对话大疆汪滔：求真理得自由活成故事",
+      "file_type": "document",
+      "source_file": "raw/对话大疆汪滔：求真理得自由活成故事.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": "宋玮",
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "汪滔",
+      "target": "大疆创新",
+      "relation": "founded",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/entities/汪滔.md",
+      "source_location": "line 18",
+      "weight": 1.0
+    },
+    {
+      "source": "汪滔",
+      "target": "熵减管理",
+      "relation": "proposed",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/熵减管理.md",
+      "source_location": "line 14",
+      "weight": 1.0
+    },
+    {
+      "source": "汪滔",
+      "target": "创业成长曲线",
+      "relation": "exemplifies",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/创业成长曲线.md",
+      "source_location": "line 14",
+      "weight": 1.0
+    },
+    {
+      "source": "汪滔",
+      "target": "李泽湘",
+      "relation": "studied_under",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/entities/汪滔.md",
+      "source_location": "line 17",
+      "weight": 1.0
+    },
+    {
+      "source": "汪滔",
+      "target": "激极尽志",
+      "relation": "embodied",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": "line 33",
+      "weight": 0.8
+    },
+    {
+      "source": "大疆创新",
+      "target": "田园时代",
+      "relation": "experienced",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": "line 38",
+      "weight": 1.0
+    },
+    {
+      "source": "大疆创新",
+      "target": "激极尽志",
+      "relation": "valued",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": "line 33",
+      "weight": 1.0
+    },
+    {
+      "source": "大疆创新",
+      "target": "求真品诚",
+      "relation": "valued",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": "line 33",
+      "weight": 1.0
+    },
+    {
+      "source": "大疆创新",
+      "target": "熵减管理",
+      "relation": "practices",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": "line 68",
+      "weight": 1.0
+    },
+    {
+      "source": "大疆创新",
+      "target": "金字塔型组织",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": "line 56",
+      "weight": 1.0
+    },
+    {
+      "source": "大疆创新",
+      "target": "天空之城",
+      "relation": "located_at",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": "line 18",
+      "weight": 1.0
+    },
+    {
+      "source": "大疆创新",
+      "target": "拓竹",
+      "relation": "spawned",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": "line 61",
+      "weight": 1.0
+    },
+    {
+      "source": "熵减管理",
+      "target": "熵减带宽",
+      "relation": "includes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/熵减管理.md",
+      "source_location": "line 18",
+      "weight": 1.0
+    },
+    {
+      "source": "熵减管理",
+      "target": "管理第一宇宙速度",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/熵减管理.md",
+      "source_location": "line 22",
+      "weight": 1.0
+    },
+    {
+      "source": "熵减管理",
+      "target": "创业成长曲线",
+      "relation": "addresses",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/熵减管理.md",
+      "source_location": "line 59",
+      "weight": 1.0
+    },
+    {
+      "source": "熵减管理",
+      "target": "天才驱动",
+      "relation": "contrast_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "wiki/concepts/熵减管理.md",
+      "source_location": "line 14",
+      "weight": 0.6
+    },
+    {
+      "source": "创业成长曲线",
+      "target": "天才驱动",
+      "relation": "starts_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/创业成长曲线.md",
+      "source_location": "line 18",
+      "weight": 1.0
+    },
+    {
+      "source": "创业成长曲线",
+      "target": "系统驱动",
+      "relation": "evolves_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/创业成长曲线.md",
+      "source_location": "line 36",
+      "weight": 1.0
+    },
+    {
+      "source": "创业成长曲线",
+      "target": "田园时代",
+      "relation": "includes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/创业成长曲线.md",
+      "source_location": "line 26",
+      "weight": 1.0
+    },
+    {
+      "source": "激极尽志",
+      "target": "求真品诚",
+      "relation": "evolves_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "wiki/entities/大疆创新.md",
+      "source_location": "line 50",
+      "weight": 0.8
+    },
+    {
+      "source": "汪滔访谈-晚点2025",
+      "target": "汪滔",
+      "relation": "documents",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/sources/汪滔访谈-晚点2025.md",
+      "source_location": "line 71",
+      "weight": 1.0
+    },
+    {
+      "source": "汪滔访谈-晚点2025",
+      "target": "大疆创新",
+      "relation": "documents",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/sources/汪滔访谈-晚点2025.md",
+      "source_location": "line 72",
+      "weight": 1.0
+    },
+    {
+      "source": "汪滔访谈-晚点2025",
+      "target": "熵减管理",
+      "relation": "introduces",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/sources/汪滔访谈-晚点2025.md",
+      "source_location": "line 76",
+      "weight": 1.0
+    },
+    {
+      "source": "汪滔访谈-晚点2025",
+      "target": "创业成长曲线",
+      "relation": "covers",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/sources/汪滔访谈-晚点2025.md",
+      "source_location": "line 77",
+      "weight": 1.0
+    },
+    {
+      "source": "汪滔访谈-晚点2025",
+      "target": "raw对话大疆汪滔",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/sources/汪滔访谈-晚点2025.md",
+      "source_location": "line 7",
+      "weight": 1.0
+    },
+    {
+      "source": "汪滔访谈-晚点2025",
+      "target": "宋玮",
+      "relation": "authored_by",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/sources/汪滔访谈-晚点2025.md",
+      "source_location": "line 19",
+      "weight": 1.0
+    },
+    {
+      "source": "raw对话大疆汪滔",
+      "target": "汪滔",
+      "relation": "about",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "raw/对话大疆汪滔：求真理得自由活成故事.md",
+      "source_location": "title",
+      "weight": 1.0
+    },
+    {
+      "source": "raw对话大疆汪滔",
+      "target": "宋玮",
+      "relation": "authored_by",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "raw/对话大疆汪滔：求真理得自由活成故事.md",
+      "source_location": "metadata",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "大疆二十年访谈综合",
+      "label": "大疆二十年访谈综合",
+      "nodes": [
+        "汪滔",
+        "大疆创新",
+        "汪滔访谈-晚点2025",
+        "raw对话大疆汪滔"
+      ],
+      "relation": "synthesized_from",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/sources/汪滔访谈-晚点2025.md"
+    },
+    {
+      "id": "熵减管理框架",
+      "label": "熵减管理框架",
+      "nodes": [
+        "熵减管理",
+        "熵减带宽",
+        "管理第一宇宙速度"
+      ],
+      "relation": "part_of",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/熵减管理.md"
+    },
+    {
+      "id": "创业成长两阶段",
+      "label": "创业成长两阶段",
+      "nodes": [
+        "天才驱动",
+        "系统驱动",
+        "田园时代",
+        "熵减管理"
+      ],
+      "relation": "forms",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "wiki/concepts/创业成长曲线.md"
+    }
+  ],
+  "source": "semantic"
+}

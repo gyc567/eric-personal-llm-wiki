@@ -1,0 +1,22 @@
+{
+  "files": {
+    "code": [],
+    "document": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      "wiki/log.md",
+      "wiki/index.md",
+      "wiki/concepts/\u71b5\u51cf\u7ba1\u7406.md",
+      "wiki/concepts/\u521b\u4e1a\u6210\u957f\u66f2\u7ebf.md",
+      "wiki/sources/\u6c6a\u6ed4\u8bbf\u8c08-\u665a\u70b92025.md",
+      "wiki/entities/\u6c6a\u6ed4.md",
+      "wiki/entities/\u5927\u7586\u521b\u65b0.md",
+      "raw/\u5bf9\u8bdd\u5927\u7586\u6c6a\u6ed4\uff1a\u6c42\u771f\u7406\u5f97\u81ea\u7531\u6d3b\u6210\u6545\u4e8b.md"
+    ],
+    "paper": [],
+    "image": [],
+    "video": []
+  },
+  "total_files": 10,
+  "total_words": 2163
+}
